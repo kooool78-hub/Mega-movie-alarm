@@ -1,17 +1,30 @@
 {
-  "last_update_id": 179324072,
-  "active": true,
-  "theaters": [
-    "송도"
-  ],
-  "dates": [
-    "20261208"
-  ],
-  "screens": [
-    "돌비",
-    "dolby"
-  ],
-  "movies": [],
+  "last_update_id": 179324075,
+  "megabox": {
+    "active": true,
+    "theaters": [
+      "송도"
+    ],
+    "dates": [
+      "20261208"
+    ],
+    "screens": [
+      "돌비",
+      "dolby"
+    ],
+    "movies": []
+  },
+  "cgv": {
+    "active": true,
+    "theaters": [
+      "용산"
+    ],
+    "dates": [
+      "20261202"
+    ],
+    "screens": [],
+    "movies": []
+  },
   "seen_ids": [
     "2612084062004",
     "2612084062005",
