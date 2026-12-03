@@ -35,7 +35,7 @@ def load_state() -> dict:
     st = {
         "last_update_id": 0,
         "megabox": {"active": True, "theaters": ["송도"], "dates": [today_str], "screens": ["돌비", "dolby"], "movies": []},
-        "cgv": {"active": True, "theaters": ["용산"], "dates": [today_str], "screens": ["imax", "아이맥스"], "movies": []},
+        "cgv": {"active": False, "theaters": ["용산"], "dates": [today_str], "screens": ["imax", "아이맥스"], "movies": []},
         "seen_ids": [],
     }
     if os.path.exists(STATE_FILE):
